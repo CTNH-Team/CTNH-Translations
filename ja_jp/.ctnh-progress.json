@@ -53,9 +53,9 @@
       "remote_name": "CTNHCore/ja_jp.json",
       "stats": {
         "duplicate_keys": 0,
-        "emitted_entries": 1629,
+        "emitted_entries": 1687,
         "skipped_empty_translation": 3,
-        "skipped_filtered_stage": 368,
+        "skipped_filtered_stage": 310,
         "total_entries": 2000
       },
       "total": 2000
@@ -89,9 +89,9 @@
       "remote_name": "CTNHMana/ja_jp.json",
       "stats": {
         "duplicate_keys": 0,
-        "emitted_entries": 7,
+        "emitted_entries": 28,
         "skipped_empty_translation": 2,
-        "skipped_filtered_stage": 1285,
+        "skipped_filtered_stage": 1264,
         "total_entries": 1294
       },
       "total": 1294
