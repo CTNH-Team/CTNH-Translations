@@ -41,15 +41,15 @@
       "remote_name": "CTNHAstral/en_us.json",
       "stats": {
         "duplicate_keys": 0,
-        "emitted_entries": 67,
+        "emitted_entries": 76,
         "manual_stage_one_duplicate_keys": 0,
-        "manual_stage_one_entries": 0,
+        "manual_stage_one_entries": 13,
         "manual_stage_one_skipped_empty_translation": 0,
-        "manual_stage_one_skipped_non_human_modified": 67,
-        "manual_stage_one_skipped_non_stage_one": 9,
+        "manual_stage_one_skipped_non_human_modified": 63,
+        "manual_stage_one_skipped_non_stage_one": 0,
         "manual_stage_one_total_entries": 76,
         "skipped_empty_translation": 0,
-        "skipped_filtered_stage": 9,
+        "skipped_filtered_stage": 0,
         "total_entries": 76
       },
       "total": 76
@@ -59,15 +59,15 @@
       "remote_name": "CTNHBio/en_us.json",
       "stats": {
         "duplicate_keys": 0,
-        "emitted_entries": 180,
+        "emitted_entries": 182,
         "manual_stage_one_duplicate_keys": 0,
-        "manual_stage_one_entries": 0,
+        "manual_stage_one_entries": 25,
         "manual_stage_one_skipped_empty_translation": 0,
-        "manual_stage_one_skipped_non_human_modified": 180,
-        "manual_stage_one_skipped_non_stage_one": 3,
+        "manual_stage_one_skipped_non_human_modified": 157,
+        "manual_stage_one_skipped_non_stage_one": 1,
         "manual_stage_one_total_entries": 183,
         "skipped_empty_translation": 0,
-        "skipped_filtered_stage": 3,
+        "skipped_filtered_stage": 1,
         "total_entries": 183
       },
       "total": 183
