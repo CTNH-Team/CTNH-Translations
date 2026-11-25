@@ -89,9 +89,9 @@
       "remote_name": "CTNHMana/ja_jp.json",
       "stats": {
         "duplicate_keys": 0,
-        "emitted_entries": 28,
+        "emitted_entries": 118,
         "skipped_empty_translation": 2,
-        "skipped_filtered_stage": 1264,
+        "skipped_filtered_stage": 1174,
         "total_entries": 1294
       },
       "total": 1294
